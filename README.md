@@ -6,6 +6,8 @@ The module also ships an optional "drill-down" rendering style for top-level (L0
 
 Product page: [kishansavaliya.com/magento-2-admin-menu-manager.html](https://kishansavaliya.com/magento-2-admin-menu-manager.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ![Manager grid with overrides applied](docs/screenshots/manager-grid-overrides-applied.png)
 
 ## Features
@@ -155,7 +157,7 @@ After these steps the tables `panth_admin_menu_view`, `panth_admin_menu_override
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-admin-menu-manager.html](https://kishansavaliya.com/magento-2-admin-menu-manager.html)
-- Contact form: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
 - Email: kishansavaliyakb@gmail.com
 - GitHub issues: [github.com/mage2sk/module-admin-menu-manager/issues](https://github.com/mage2sk/module-admin-menu-manager/issues)
 
