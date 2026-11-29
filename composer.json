@@ -2,7 +2,7 @@
     "name": "mage2kishan/module-admin-menu-manager",
     "description": "Customises the Magento 2 backend menu \u2014 hide, rename, re-icon, recolor, reorder and reparent any item, grouped into named 'views' you can flip between with one click. Includes an optional drilldown rendering style that adds a back button + search box to crowded L0 panels. Admin-only, no storefront impact.",
     "type": "magento2-module",
-    "version": "1.0.17",
+    "version": "1.0.18",
     "license": "MIT",
     "keywords": [
         "magento2",
@@ -28,7 +28,7 @@
         }
     ],
     "require": {
-        "php": "~8.1.0||~8.2.0||~8.3.0||~8.4.0",
+        "php": "~8.1.0||~8.2.0||~8.3.0||~8.4.0||~8.5.0",
         "mage2kishan/module-core": "^1.0",
         "magento/framework": "^103.0",
         "magento/module-backend": "^102.0",
