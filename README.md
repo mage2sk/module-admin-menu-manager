@@ -161,6 +161,10 @@ After these steps the tables `panth_admin_menu_view`, `panth_admin_menu_override
 - Email: kishansavaliyakb@gmail.com
 - GitHub issues: [github.com/mage2sk/module-admin-menu-manager/issues](https://github.com/mage2sk/module-admin-menu-manager/issues)
 
+## Community
+
+Join [CTRL + ALT + AI](https://discord.gg/jkpZJfQGYP), a free Discord community to share prompts, compare AI tools, and learn from real experiments with agents and automation.
+
 ## License
 
 Free and open source under the MIT License. See [LICENSE.txt](LICENSE.txt).
